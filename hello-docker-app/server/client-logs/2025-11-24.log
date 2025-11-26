@@ -1,0 +1,11 @@
+[2025-11-24T05:55:53.082Z] [INFO] AppComponent initializedUserIDundefined
+[2025-11-24T05:55:53.197Z] [INFO] AppComponent initializedUserIDundefined
+[2025-11-24T05:55:53.206Z] [INFO] Angular is running in development mode.UserIDundefined
+[2025-11-24T05:55:53.218Z] [INFO] Angular hydrated 1 component(s) and 9 node(s), 0 component(s) were skipped. Learn more at https://angular.io/guide/hydration.UserIDundefined
+[2025-11-24T06:09:27.044Z] [INFO] [vite] server connection lost. Polling for restart...UserIDundefined
+[2025-11-24T06:51:43.127Z] [INFO] AppComponent initialized
+[2025-11-24T06:51:43.349Z] [INFO] AppComponent initialized
+[2025-11-24T06:51:43.357Z] [INFO] Angular is running in development mode.
+[2025-11-24T06:51:43.428Z] [INFO] Angular hydrated 1 component(s) and 9 node(s), 0 component(s) were skipped. Learn more at https://angular.io/guide/hydration.
+[2025-11-24T06:52:11.879Z] [INFO] User clicked INFO button {"feature":"demo-button"}
+[2025-11-24T06:52:14.847Z] [ERROR] User clicked ERROR button {"feature":"demo-button"}
